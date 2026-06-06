@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: render-singapore-speed-test
+    runtime: node
+    region: singapore
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
